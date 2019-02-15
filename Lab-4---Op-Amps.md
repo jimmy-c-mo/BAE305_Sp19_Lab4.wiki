@@ -1,24 +1,26 @@
 # Lab 4 - Op Amps
 
 # By: James "Follow @jimothymorello on Twitter" Morelli
+
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+
+The purpose of this lab is to learn how to use Op Amps to construct basic ampliflying and signal conditioning circuits and to see the limits of an Op Amp.
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+
+* Various Resistors.
+* 10k and 1k Potentionometer
+* Voltage Source
+* Op Amp
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+
+![](https://github.com/jimmy-c-mo/BAE305_Sp19_Lab4/blob/master/Figure1.JPG)
+![](https://github.com/jimmy-c-mo/BAE305_Sp19_Lab4/blob/master/Figure2.JPG)
+![](https://github.com/jimmy-c-mo/BAE305_Sp19_Lab4/blob/master/Figure3.JPG)
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
 How did you test the system to get your results
 # Test Results
-What are your results?
+![](https://github.com/jimmy-c-mo/BAE305_Sp19_Lab4/blob/master/Graphsfor123.JPG)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
